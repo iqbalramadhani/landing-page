@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SD Sekolah Dasar - Meraih Prestasi, Membangun Karakter</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <i class="ph-fill ph-student"></i>
+                <div class="logo-text">
+                    <span class="logo-main">SD Sekolah Dasar</span>
+                    <span class="logo-sub">Terakreditasi A</span>
+                </div>
+            </a>
+            <div class="nav-links">
+                <a href="#beranda" class="nav-link active">Beranda</a>
+                <a href="#profil" class="nav-link">Profil</a>
+                <a href="#fasilitas" class="nav-link">Fasilitas</a>
+                <a href="#kaldik" class="nav-link">Kaldik</a>
+                <a href="#galeri" class="nav-link">Galeri</a>
+                <a href="#kontak" class="btn btn-primary">Daftar Sekarang</a>
+            </div>
+            <div class="menu-toggle" id="mobile-menu">
+                <i class="ph ph-list"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="beranda">
+        <div class="hero-bg-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="badge">
+                    <i class="ph-fill ph-star"></i> Sekolah Ramah Anak
+                </div>
+                <h1 class="hero-title">Membangun Generasi <span class="text-gradient">Cerdas & Berkarakter</span> Sejak Dini</h1>
+                <p class="hero-description">
+                    Kami tidak hanya mendidik untuk meraih prestasi akademik, tetapi juga membentuk karakter unggul menuju Indonesia Emas. Bergabunglah bersama sekolah yang percaya pada potensi setiap anak.
+                </p>
+                <div class="hero-actions">
+                    <a href="#profil" class="btn btn-primary btn-lg">Pelajari Lebih Lanjut <i class="ph-bold ph-arrow-right"></i></a>
+                    <a href="#kaldik" class="btn btn-outline btn-lg">Lihat Kalender <i class="ph-bold ph-calendar"></i></a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">25+</span>
+                        <span class="stat-label">Tahun Berpengalaman</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number">1000+</span>
+                        <span class="stat-label">Siswa Berprestasi</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="image-card main-img-card">
+                    <div class="img-placeholder" style="background: linear-gradient(135deg, #FFB75E 0%, #ED8F03 100%); width: 100%; height: 100%; display: flex; align-items: center; justify-content: center;">
+                        <i class="ph-duotone ph-student" style="font-size: 8rem; color: white; opacity: 0.8;"></i>
+                    </div>
+                    <!-- Assuming we want a real image, user can replace, but placeholder is beautiful for now -->
+                </div>
+                <div class="floating-element float-1">
+                    <div class="icon-box bg-blue">
+                        <i class="ph-fill ph-books"></i>
+                    </div>
+                    <span>Kurikulum Modern</span>
+                </div>
+                <div class="floating-element float-2">
+                    <div class="icon-box bg-green">
+                        <i class="ph-fill ph-medal"></i>
+                    </div>
+                    <span>Berprestasi</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Profil Section -->
+        <section id="profil" class="section bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Kenapa Memilih SD Sekolah Dasar?</h2>
+                    <p class="section-subtitle">Kami berkomitmen memberikan pendidikan terbaik dengan lingkungan yang mendukung perkembangan kognitif, emosional, dan sosial anak.</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon text-primary">
+                            <i class="ph-duotone ph-book-open-text"></i>
+                        </div>
+                        <h3>Kurikulum Kreatif</h3>
+                        <p>Mengintegrasikan kurikulum nasional dengan pendekatan pembelajaran berbasis proyek (Project Based Learning) yang menyenangkan.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon text-secondary">
+                            <i class="ph-duotone ph-users-three"></i>
+                        </div>
+                        <h3>Pengajar Profesional</h3>
+                        <p>Guru yang tidak hanya mengajar, tetapi juga menjadi fasilitator dan mentor bagi setiap siswa dengan penuh kasih sayang.</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon text-success">
+                            <i class="ph-duotone ph-star"></i>
+                        </div>
+                        <h3>Pengembangan Karakter</h3>
+                        <p>Fokus pada pendidikan moral, etika, dan disiplin untuk membentuk generasi penerus yang berakhlak mulia.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fasilitas Section -->
+        <section id="fasilitas" class="section">
+            <div class="container">
+                <div class="fasilitas-wrapper">
+                    <div class="fasilitas-content">
+                        <div class="badge badge-primary">Fasilitas Sekolah</div>
+                        <h2 class="section-title">Mendukung Potensi Maksimal Anak</h2>
+                        <p class="section-subtitle">Fasilitas modern dan memadai yang dirancang khusus untuk menciptakan lingkungan belajar yang aman, nyaman, dan edukatif.</p>
+                        
+                        <ul class="fasilitas-list">
+                            <li>
+                                <i class="ph-fill ph-check-circle text-primary"></i>
+                                <span>Ruang Kelas Full AC & Multimedia</span>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-check-circle text-primary"></i>
+                                <span>Perpustakaan Digital & Konvensional</span>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-check-circle text-primary"></i>
+                                <span>Laboratorium Komputer & Sains</span>
+                            </li>
+                            <li>
+                                <i class="ph-fill ph-check-circle text-primary"></i>
+                                <span>Fasilitas Olahraga & Ekstrakurikuler</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="fasilitas-image">
+                        <!-- Placeholder for visual -->
+                        <div class="image-grid">
+                            <div class="grid-img img-1 bg-primary">
+                                <i class="ph-duotone ph-chalkboard-teacher"></i>
+                            </div>
+                            <div class="grid-img img-2 bg-secondary">
+                                <i class="ph-duotone ph-books"></i>
+                            </div>
+                            <div class="grid-img img-3 bg-success">
+                                <i class="ph-duotone ph-football"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Galeri Kegiatan Section -->
+        <section id="galeri" class="section">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Galeri Kegiatan</h2>
+                    <p class="section-subtitle">Momen keseruan dan pembelajaran berharga siswa-siswi SD Sekolah Dasar.</p>
+                </div>
+                
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&q=80&w=800" alt="Siswa belajar di kelas" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">PBM Interaktif</h3>
+                            <p class="gallery-subtitle">Pembelajaran di dalam kelas</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&q=80&w=800" alt="Belajar bersama" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Diskusi Kelompok</h3>
+                            <p class="gallery-subtitle">Melatih kerja sama tim</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1610484826967-09c5720778c7?auto=format&fit=crop&q=80&w=800" alt="Siswa mengangkat tangan" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Siswa Aktif</h3>
+                            <p class="gallery-subtitle">Mendorong keberanian bertanya</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1546430498-05c7b9472391?auto=format&fit=crop&q=80&w=800" alt="Kegiatan luar ruangan" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Outdoor Learning</h3>
+                            <p class="gallery-subtitle">Belajar dari alam sekitar</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1511629091441-ee46146481b6?auto=format&fit=crop&q=80&w=800" alt="Pertemanan" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Lingkungan Inklusif</h3>
+                            <p class="gallery-subtitle">Membangun pertemanan yang sehat</p>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&q=80&w=800" alt="Suasana kelas" class="gallery-img">
+                        <div class="gallery-overlay">
+                            <h3 class="gallery-title">Fasilitas Lengkap</h3>
+                            <p class="gallery-subtitle">Kelas yang nyaman untuk belajar</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center" style="margin-top: 3rem;">
+                    <a href="#" class="btn btn-outline">Lihat Lebih Banyak <i class="ph-bold ph-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Kalender Akademik (Kaldik) Section -->
+        <section id="kaldik" class="section bg-light">
+            <div class="container">
+                <div class="section-header text-center">
+                    <h2 class="section-title">Kalender Akademik</h2>
+                    <p class="section-subtitle">Informasi jadwal kegiatan belajar mengajar, ujian, dan hari libur SD Sekolah Dasar.</p>
+                </div>
+
+                <div class="kaldik-container">
+                    <div class="kaldik-sidebar">
+                        <div class="kaldik-sidebar-header">
+                            <h3>Informasi Kegiatan</h3>
+                            <button class="btn btn-outline btn-sm">Bulan Ini</button>
+                        </div>
+                        <ul class="event-list" id="event-list">
+                            <!-- Events will be populated by JS -->
+                        </ul>
+                    </div>
+                    
+                    <div class="calendar-wrapper">
+                        <div class="calendar-header">
+                            <button id="prev-month" class="calendar-btn"><i class="ph-bold ph-caret-left"></i></button>
+                            <h3 id="current-month">Bulan Tahun</h3>
+                            <button id="next-month" class="calendar-btn"><i class="ph-bold ph-caret-right"></i></button>
+                        </div>
+                        <div class="calendar-grid">
+                            <div class="weekday">Min</div>
+                            <div class="weekday">Sen</div>
+                            <div class="weekday">Sel</div>
+                            <div class="weekday">Rab</div>
+                            <div class="weekday">Kam</div>
+                            <div class="weekday">Jum</div>
+                            <div class="weekday">Sab</div>
+                            <!-- Days will be populated by JS -->
+                            <div class="days-container" id="calendar-days"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="kontak" class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="ph-fill ph-student text-white"></i>
+                        <span class="logo-main text-white" style="font-size: 1.5rem; font-weight:800;">SD Sekolah Dasar</span>
+                    </div>
+                    <p class="footer-desc">Sekolah dasar unggulan yang berkomitmen mencetak generasi cerdas, berkarakter, dan siap menghadapi tantangan masa depan.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                        <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                        <a href="#"><i class="ph-fill ph-youtube-logo"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Tautan Cepat</h4>
+                    <ul>
+                        <li><a href="#beranda">Beranda</a></li>
+                        <li><a href="#profil">Profil Sekolah</a></li>
+                        <li><a href="#fasilitas">Fasilitas</a></li>
+                        <li><a href="#galeri">Galeri Kegiatan</a></li>
+                        <li><a href="#kaldik">Kalender Akademik</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Hubungi Kami</h4>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="ph-fill ph-map-pin"></i>
+                            <span>Jl. Pendidikan No. 123, Jakarta Selatan</span>
+                        </li>
+                        <li>
+                            <i class="ph-fill ph-phone"></i>
+                            <span>(021) 1234-5678</span>
+                        </li>
+                        <li>
+                            <i class="ph-fill ph-envelope"></i>
+                            <span>info@sdsekolahdasar.sch.id</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SD Sekolah Dasar. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
